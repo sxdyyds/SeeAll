@@ -12,11 +12,11 @@ Overall:
 
 SGLA:
 
-![Figure_2](./figs/Figure_2.png)
+![Figure_2](./figs/Figure_3.png)
 
 MoDEE:
 
-![Figure_2](./figs/Figure_2.png)
+![Figure_2](./figs/Figure_4.png)
 
 ## Installation
 
