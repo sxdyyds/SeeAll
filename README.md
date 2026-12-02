@@ -68,7 +68,7 @@ python basicsr/test.py -opt options/super_resolution/test/test_SeemoRe16_L_X4.ym
 
 ## Visulization and Pretrained Models
 
-https://drive.google.com/drive/folders/1xraPzwQCVMffZdkoVnZ9rLi6dP6RNfY8?usp=sharing
+[https://drive.google.com/drive/folders/1xraPzwQCVMffZdkoVnZ9rLi6dP6RNfY8?usp=sharing](https://drive.google.com/drive/folders/1vYapMzuWJFIts5NM2hMfs8bsnEKQeyYn?usp=sharing)
 
 ## Results
 
